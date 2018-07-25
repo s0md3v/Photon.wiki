@@ -1,1 +1,1 @@
-Wiki is under development, check again later.
+Welcome to Photon wiki.
