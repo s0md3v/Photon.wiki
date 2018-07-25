@@ -53,18 +53,6 @@ It can be used when certain parts of the target website require authentication b
 
 `python photon.py -u "http://example.com" -c "PHPSESSID=u5423d78fqbaju9a0qke25ca87"`
 
-### Ninja Mode
-Option: `-n` or `--ninja`
-
-This option enables Ninja mode. In this mode, Photon uses the following websites to make requests on your behalf.
-
-- [codebeautify.org](https://codebeautify.org)
-- [photopea.com](https://www.photopea.com)
-- [pixlr.com](https://pixlr.com/)
-
-Contrary to the name, it doesn't stop you from making requests to the target.\
-For more information see: [Why Photon?](https://github.com/s0md3v/Photon/wiki/Why-Photon%3F)
-
 ### Custom seed URLs
 Option: `-s` or `--seeds`
 
@@ -78,6 +66,25 @@ Option: `-r` or `--regex`
 It is possible to extract strings during crawling by specifying a regex pattern with this option.
 
 `python photon.py -u "http://example.com" --regex "\d{10}"`
+
+### Skip data extraction
+Option: `--only-urls`
+
+This option skips the extraction of data such as intel and js files. It should come in handy when your goal is to only crawl the target.
+
+`python photon.py -u "http://example.com" --only-urls`
+
+### Ninja Mode
+Option: `--ninja`
+
+This option enables Ninja mode. In this mode, Photon uses the following websites to make requests on your behalf.
+
+- [codebeautify.org](https://codebeautify.org)
+- [photopea.com](https://www.photopea.com)
+- [pixlr.com](https://pixlr.com/)
+
+Contrary to the name, it doesn't stop you from making requests to the target.\
+For more information see: [Why Photon?](https://github.com/s0md3v/Photon/wiki/Why-Photon%3F)
 
 ### Dumping DNS data
 Option: `--dns`
