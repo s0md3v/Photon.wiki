@@ -7,7 +7,7 @@ Python has been tested tested on [Termux](https://termux.com/), Windows (7 & 10)
 Feel free to report any bugs you encounter.
 
 #### Colors
-Mac & Windows don't support ascii color codes so the output won't be colored on Mac & Windows.
+Mac & Windows don't support ANSI escape sequences so the output won't be colored on Mac & Windows.
 
 ### Dependencies
 - requests
