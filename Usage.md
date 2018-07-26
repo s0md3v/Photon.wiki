@@ -11,6 +11,7 @@ usage: photon.py [options]
   -t --threads          number of threads
   -d --delay            delay between requests
   -e --export           export formatted result   
+  --timeout             http requests timeout
   --ninja               ninja mode
   --update              update photon
   --dns                 dump dns data
@@ -19,10 +20,8 @@ usage: photon.py [options]
 
 ### Crawl a single website
 Option: `-u` or `--url`
-Crawl a single website. This option requires a target URL in following form:
-Run sqlmap against a single target URL. This option requires a target URL in following form:
 
-`http(s)://targeturl[:port]/[...]`
+Crawl a single website.
 
 `python photon.py -u "http://example.com"`
 
@@ -39,6 +38,13 @@ Option: `-l` or `--level` **|** Default: `2`
 Using this option user can set a recursion limit for crawling. For example, a depth of `2` means Photon will find all the URLs from the homepage and seeds (level 1) and then will crawl those levels as well (level 2).
 
 `python photon.py -u "http://example.com" -l 3`
+
+### Timeout
+Option: `--timeout` **|** Default: `5`
+
+It is possible to specify a number of seconds to wait before considering the HTTP(S) request timed out.
+
+`python photon.py -u "http://example.com --timeout=4"
 
 ### Number of threads
 Option: `-t` or `--threads` **|** Default: `2`
