@@ -3,13 +3,14 @@
 ```
 usage: photon.py [options]
 
-  -u --url ROOT         root url
-  -c --cookie COOK      cookie
-  -r -regex REGEX       regex pattern
-  -s --seeds SEEDS      additional seed urls
-  -l --level LEVEL      levels to crawl
-  -t --threads THREADS  number of threads
-  -d --delay DELAY      delay between requests
+  -u --url              root url
+  -c --cookie           cookie
+  -r -regex             regex pattern
+  -s --seeds            additional seed urls
+  -l --level            levels to crawl
+  -t --threads          number of threads
+  -d --delay            delay between requests
+  -e --export           export formatted result   
   --ninja               ninja mode
   --update              update photon
   --dns                 dump dns data
@@ -68,6 +69,16 @@ Option: `-r` or `--regex`
 It is possible to extract strings during crawling by specifying a regex pattern with this option.
 
 `python photon.py -u "http://example.com" --regex "\d{10}"`
+
+### Export formatted result
+Option: `-e` or `--export`
+
+With `-e` option you can specify a output format in which the data will be saved.
+
+`python photon.py -u "http://example.com" --export=json`
+
+Currently supported formats are:
+- json
 
 ### Skip data extraction
 Option: `--only-urls`
