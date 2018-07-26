@@ -9,9 +9,11 @@ usage: photon.py [options]
   -s --seeds SEEDS      additional seed urls
   -l --level LEVEL      levels to crawl
   -t --threads THREADS  number of threads
-  -n, --ninja           ninja mode
   -d --delay DELAY      delay between requests
+  --ninja               ninja mode
+  --update              update photon
   --dns                 dump dns data
+  --only-urls           only extract urls
 ```
 
 ### Crawl a single website
@@ -73,6 +75,13 @@ Option: `--only-urls`
 This option skips the extraction of data such as intel and js files. It should come in handy when your goal is to only crawl the target.
 
 `python photon.py -u "http://example.com" --only-urls`
+
+### Update
+Option: `--update`
+
+If this option is enabled, photon will check for updates. If a newer version will available, Photon will download and merge the updates into the current directory without overwriting other files.
+
+`python photon.py --update`
 
 ### Ninja Mode
 Option: `--ninja`
