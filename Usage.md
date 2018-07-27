@@ -4,12 +4,12 @@
 usage: photon.py [options]
 
   -u --url              root url
-  -c --cookie           cookie
-  -r -regex             regex pattern
-  -s --seeds            additional seed urls
   -l --level            levels to crawl
   -t --threads          number of threads
   -d --delay            delay between requests
+  -c --cookie           cookie
+  -r --regex             regex pattern
+  -s --seeds            additional seed urls
   -e --export           export formatted result
   -o --output           specify output directory
   --timeout             http requests timeout
