@@ -1,1 +1,26 @@
 Welcome to Photon wiki.
+
+### Compatibility & Dependencies
+- [Python versions](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#python-versions)
+- [Operating systems](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#operating-systems)
+- [Colors](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#colors)
+- [Dependencies](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#dependencies)
+
+### Usage
+- [Crawl a single website](https://github.com/s0md3v/Photon/wiki/Usage#crawl-a-single-website)
+- [Delay between each HTTP request](https://github.com/s0md3v/Photon/wiki/Usage#delay-between-each-http-request)
+- [Depth of crawling](https://github.com/s0md3v/Photon/wiki/Usage#depth-of-crawling)
+- [Timeout](https://github.com/s0md3v/Photon/wiki/Usage#timeout)
+- [Number of threads](https://github.com/s0md3v/Photon/wiki/Usage#number-of-threads)
+- [Cookies](https://github.com/s0md3v/Photon/wiki/Usage#cookies)
+- [Custom seed URLs](https://github.com/s0md3v/Photon/wiki/Usage#custom-seed-urls)
+- [Custom regex pattern](https://github.com/s0md3v/Photon/wiki/Usage#custom-regex-pattern)
+- [Export formatted result](https://github.com/s0md3v/Photon/wiki/Usage#export-formatted-result)
+- [Skip data extraction](https://github.com/s0md3v/Photon/wiki/Usage#skip-data-extraction)
+- [Update](https://github.com/s0md3v/Photon/wiki/Usage#update)
+- [Ninja mode](https://github.com/s0md3v/Photon/wiki/Usage#ninja-mode)
+- [Dumping DNS data](https://github.com/s0md3v/Photon/wiki/Usage#dumping-dns-data)
+
+### Guidelines
+- [Reporting bugs](https://github.com/s0md3v/Photon/wiki/Guidelines#reporting-bugs)
+- [Submitting pull requests](https://github.com/s0md3v/Photon/wiki/Guidelines#pull-requests)
