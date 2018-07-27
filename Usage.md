@@ -8,7 +8,7 @@ usage: photon.py [options]
   -t --threads          number of threads
   -d --delay            delay between requests
   -c --cookie           cookie
-  -r --regex             regex pattern
+  -r --regex            regex pattern
   -s --seeds            additional seed urls
   -e --export           export formatted result
   -o --output           specify output directory
