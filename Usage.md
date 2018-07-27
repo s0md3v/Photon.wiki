@@ -44,7 +44,7 @@ Option: `--timeout` **|** Default: `5`
 
 It is possible to specify a number of seconds to wait before considering the HTTP(S) request timed out.
 
-`python photon.py -u "http://example.com --timeout=4"
+`python photon.py -u "http://example.com --timeout=4`
 
 ### Number of threads
 Option: `-t` or `--threads` **|** Default: `2`
