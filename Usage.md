@@ -10,12 +10,14 @@ usage: photon.py [options]
   -l --level            levels to crawl
   -t --threads          number of threads
   -d --delay            delay between requests
-  -e --export           export formatted result   
+  -e --export           export formatted result
+  -o --output           specify output directory
   --timeout             http requests timeout
   --ninja               ninja mode
   --update              update photon
   --dns                 dump dns data
   --only-urls           only extract urls
+  --user-agent          specify user-agent(s)
 ```
 
 ### Crawl a single website
@@ -25,26 +27,12 @@ Crawl a single website.
 
 `python photon.py -u "http://example.com"`
 
-### Delay between each HTTP request
-Option: `-d` or `--delay` **|** Default: `0`
-
-It is possible to specify a number of seconds to hold between each HTTP(S) request. The valid value is a int, for instance 1 means a second.
-
-`python photon.py -u "http://example.com" -d 2`
-
 ### Depth of crawling
 Option: `-l` or `--level` **|** Default: `2`
 
 Using this option user can set a recursion limit for crawling. For example, a depth of `2` means Photon will find all the URLs from the homepage and seeds (level 1) and then will crawl those levels as well (level 2).
 
 `python photon.py -u "http://example.com" -l 3`
-
-### Timeout
-Option: `--timeout` **|** Default: `5`
-
-It is possible to specify a number of seconds to wait before considering the HTTP(S) request timed out.
-
-`python photon.py -u "http://example.com --timeout=4`
 
 ### Number of threads
 Option: `-t` or `--threads` **|** Default: `2`
@@ -54,20 +42,50 @@ While threads can help to speed up crawling, they might also trigger security me
 
 `python photon.py -u "http://example.com" -t 10`
 
+### Delay between each HTTP request
+Option: `-d` or `--delay` **|** Default: `0`
+
+It is possible to specify a number of seconds to hold between each HTTP(S) request. The valid value is a int, for instance 1 means a second.
+
+`python photon.py -u "http://example.com" -d 2`
+
+### Timeout
+Option: `--timeout` **|** Default: `5`
+
+It is possible to specify a number of seconds to wait before considering the HTTP(S) request timed out.
+
+`python photon.py -u "http://example.com --timeout=4`
+
 ### Cookies
-Option: `-c` or `--cookies`
+Option: `-c` or `--cookies` **|** Default: `no cookie header is sent`
 
 This option lets you add a Cookie header to each HTTP request made by Photon in non-ninja mode.\
 It can be used when certain parts of the target website require authentication based on Cookies.
 
 `python photon.py -u "http://example.com" -c "PHPSESSID=u5423d78fqbaju9a0qke25ca87"`
 
-### Custom seed URLs
+### Specify output directory
+Option: `-o` or `--output` **|** Default: `domain name of target`
+
+Photon saves the results in a directory named after the domain name of the target but you can overwrite this behavior by using this option.
+
+`python photon.py -u "http://example.com" -o "mydir"`
+
+### Specify seed URL(s)
 Option: `-s` or `--seeds`
 
-You can add custom seed URLs with this option, separated by commas.
+You can add custom seed URL(s) with this option, separated by commas.
 
 `python photon.py -u "http://example.com" --seeds "http://example.com/blog/2018,http://example.com/portals.html"`
+
+### Specify user-agent(s)
+Option: `--user-agent` **|** Default: `entries from user-agents`
+
+You can use your own user agent(s) with this option, separated by commas.
+
+`python photon.py -u "http://example.com" --user-agent "curl/7.35.0,Wget/1.15 (linux-gnu)"`
+
+This option is only present to aid the user to use a specific user agent without modifying the default `user-agents.txt` file.
 
 ### Custom regex pattern
 Option: `-r` or `--regex`
