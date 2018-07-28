@@ -1,9 +1,9 @@
 ### Compatibility
 #### Python Versions
-Photon is fully compatible with python versions 2.x - 3.x at present but will end up deprecating python2.x support in near future as this project is under heavy development.
+Photon is fully compatible with python versions 2.x - 3.x at present but will most likely end up deprecating python2.x support in future as this project is under heavy development and may require features that aren't available in python2.
 
 #### Operating Systems
-Photon has been tested tested on [Termux](https://termux.com/), Windows (7 & 10), Mac, Linux (Arch, Debian, Ubnutu) and works as expected.
+Photon has been tested on Linux (Arch, Debian, Ubnutu), [Termux](https://termux.com/), Windows (7 & 10), Mac,  and works as expected.
 Feel free to report any bugs you encounter.
 
 #### Colors
