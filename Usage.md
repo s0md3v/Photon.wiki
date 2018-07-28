@@ -79,7 +79,7 @@ You can add custom seed URL(s) with this option, separated by commas.
 `python photon.py -u "http://example.com" --seeds "http://example.com/blog/2018,http://example.com/portals.html"`
 
 ### Specify user-agent(s)
-Option: `--user-agent` **|** Default: `entries from user-agents`
+Option: `--user-agent` **|** Default: `entries from user-agents.txt`
 
 You can use your own user agent(s) with this option, separated by commas.
 
