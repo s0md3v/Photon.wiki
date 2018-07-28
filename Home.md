@@ -8,10 +8,10 @@ Welcome to Photon wiki.
 
 ### Usage
 - [Crawl a single website](https://github.com/s0md3v/Photon/wiki/Usage#crawl-a-single-website)
-- [Delay between each HTTP request](https://github.com/s0md3v/Photon/wiki/Usage#delay-between-each-http-request)
 - [Depth of crawling](https://github.com/s0md3v/Photon/wiki/Usage#depth-of-crawling)
-- [Timeout](https://github.com/s0md3v/Photon/wiki/Usage#timeout)
 - [Number of threads](https://github.com/s0md3v/Photon/wiki/Usage#number-of-threads)
+- [Timeout](https://github.com/s0md3v/Photon/wiki/Usage#timeout)
+- [Delay between each HTTP request](https://github.com/s0md3v/Photon/wiki/Usage#delay-between-each-http-request)
 - [Cookies](https://github.com/s0md3v/Photon/wiki/Usage#cookies)
 - [Custom seed URLs](https://github.com/s0md3v/Photon/wiki/Usage#custom-seed-urls)
 - [Custom regex pattern](https://github.com/s0md3v/Photon/wiki/Usage#custom-regex-pattern)
