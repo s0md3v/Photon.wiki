@@ -12,6 +12,7 @@ usage: photon.py [options]
   -s --seeds            additional seed urls
   -e --export           export formatted result
   -o --output           specify output directory
+  --exclude             exclude urls by regex
   --timeout             http requests timeout
   --ninja               ninja mode
   --update              update photon
@@ -70,6 +71,13 @@ Option: `-o` or `--output` **|** Default: `domain name of target`
 Photon saves the results in a directory named after the domain name of the target but you can overwrite this behavior by using this option.
 
 `python photon.py -u "http://example.com" -o "mydir"`
+
+### Exclude specific URLs
+Option: `--exclude`
+
+URLs matching the specified regex will not be crawled or showed in the results at all.
+
+`python photon.py -u "http://example.com" --exclude="/blog/20[17|18]"`
 
 ### Specify seed URL(s)
 Option: `-s` or `--seeds`
