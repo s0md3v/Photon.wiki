@@ -14,6 +14,7 @@ Welcome to Photon wiki.
 - [Delay between each HTTP request](https://github.com/s0md3v/Photon/wiki/Usage#delay-between-each-http-request)
 - [Cookies](https://github.com/s0md3v/Photon/wiki/Usage#cookies)
 - [Specify output directory](https://github.com/s0md3v/Photon/wiki/Usage#specify-output-directory)
+- [Exclude specific URLs](https://github.com/s0md3v/Photon/wiki/Usage#exclude-specific-urls)
 - [Specify seed URL(s)](https://github.com/s0md3v/Photon/wiki/Usage#specify-seed-urls)
 - [Specify user-agent(s)](https://github.com/s0md3v/Photon/wiki/Usage#specify-user-agents)
 - [Specify regex pattern](https://github.com/s0md3v/Photon/wiki/Usage#custom-regex-pattern)
