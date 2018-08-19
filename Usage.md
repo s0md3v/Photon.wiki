@@ -12,6 +12,7 @@ usage: photon.py [options]
   -s --seeds            additional seed urls
   -e --export           export formatted result
   -o --output           specify output directory
+  --keys                extract secret keys
   --exclude             exclude urls by regex
   --timeout             http requests timeout
   --ninja               ninja mode
@@ -126,6 +127,12 @@ If this option is enabled, photon will check for updates. If a newer version wil
 
 `python photon.py --update`
 
+### Extract secret keys
+Option: `--keys`
+
+This switch tells Photon to look for high entropy strings which can be some kind of auth or API keys or hashes.
+
+`python photon.py -u http://example.com --keys`
 ### Ninja Mode
 Option: `--ninja`
 
