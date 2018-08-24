@@ -12,7 +12,7 @@ pip install photon --user
 import photon
 result = photon.crawl('http://example.com')
 ```
-The `crawl` function returns data in `json` format. A sample output can be found [here](https://gist.github.com/s0md3v/b590aa9717cc436a2cd09710f9b840f0).
+The `crawl` function returns a `dict` by default but you can use the `format='json'` argument for json output. It applies to both `crawl` and `result` functions. A sample json output can be found [here](https://gist.github.com/s0md3v/b590aa9717cc436a2cd09710f9b840f0).
 
 To make the crawling as flexible as possible, following optional arguments are present
 
