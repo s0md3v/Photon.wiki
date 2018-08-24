@@ -32,6 +32,24 @@ To make the crawling as flexible as possible, following optional arguments are p
 
 Please go through the [Photon wiki](https://github.com/s0md3v/Photon/wiki/Usage) for a detailed explanation of each option.
 
+The results are stored permanently after a crawling session. You can view them anytime as follows
+```python
+import photon
+photon.crawl('http://example.com')
+print (photon.results())
+```
+> **Why is there a separate function for it?**\
+> Well it can be used in asynchronous programming. You can view the results even when the crawling is in progress.
+
+If you are crawling different websites, you can easily clear the previous result by calling the `clear()` function as follows:
+```python
+import photon
+websites = ['https://google.com', 'https://github.com']
+for website in websites:
+    print (photon.crawl(website))
+    photon.clear()
+```
+
 ### A more advanced example
 ```python
 import photon
