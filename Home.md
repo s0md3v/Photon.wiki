@@ -1,5 +1,7 @@
 Welcome to Photon wiki.
 
+> Running photon with python > 3.3 is x2 faster due to ThreadPoolExecutor implementation.
+
 ### Compatibility & Dependencies
 - [Python versions](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#python-versions)
 - [Operating systems](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#operating-systems)
