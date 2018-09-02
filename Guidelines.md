@@ -33,7 +33,7 @@ For example, if you want to add an argument that disables colors in output you s
 
 If you need to import a new non-standard library, add it to `requirements.txt`.
 
-Mention the changes in `changes` variable in `photono.py`.
+Mention the changes in `changes` variable in `photon.py`.
 
 Please follow the following layout while submitting a pull request.
 
