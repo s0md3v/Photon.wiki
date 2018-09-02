@@ -2,7 +2,7 @@
 
 ## Reporting Bugs
 
-Make sure you have the latest version of XSStrike.
+Make sure you have the latest version of Photon.
 Please follow the following layout while starting an issue for a bug:
 
 #### Title
