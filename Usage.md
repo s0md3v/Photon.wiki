@@ -17,7 +17,7 @@ usage: photon.py [options]
   --timeout             http requests timeout
   --ninja               ninja mode
   --update              update photon
-  --dns                 dump dns data
+  --dns                 enumerate subdomains & dns data
   --only-urls           only extract urls
   --wayback             Use URLs from archive.org as seeds
   --user-agent          specify user-agent(s)
@@ -157,7 +157,7 @@ For more information see: [Why Photon?](https://github.com/s0md3v/Photon/wiki/Wh
 ### Dumping DNS data
 Option: `--dns`
 
-Create an image displaying target domain's DNS data. At present, it doesn't work if the target is a subdomain.
+Saves subdomains in 'subdomains.txt' and also generates an image displaying target domain's DNS data.
 
 `python photon.py -u http://example.com --dns`
 
