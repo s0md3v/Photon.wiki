@@ -26,7 +26,7 @@ Welcome to Photon wiki.
 - [Skip data extraction](https://github.com/s0md3v/Photon/wiki/Usage#skip-data-extraction)
 - [Update](https://github.com/s0md3v/Photon/wiki/Usage#update)
 - [Ninja mode](https://github.com/s0md3v/Photon/wiki/Usage#ninja-mode)
-- [Dumping DNS data](https://github.com/s0md3v/Photon/wiki/Usage#dumping-dns-data)
+- [Enumerate subdomains & DNS data](https://github.com/s0md3v/Photon/wiki/Usage#dumping-dns-data)
 
 ### Guidelines
 - [Reporting bugs](https://github.com/s0md3v/Photon/wiki/Guidelines#reporting-bugs)
