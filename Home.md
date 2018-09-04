@@ -21,6 +21,7 @@ Welcome to Photon wiki.
 - [Specify user-agent(s)](https://github.com/s0md3v/Photon/wiki/Usage#specify-user-agents)
 - [Specify regex pattern](https://github.com/s0md3v/Photon/wiki/Usage#custom-regex-pattern)
 - [Export formatted result](https://github.com/s0md3v/Photon/wiki/Usage#export-formatted-result)
+- [Use URLs from archive.org as seeds](https://github.com/s0md3v/Photon/wiki/Usage#use-urls-from-archiveorg-as-seeds)
 - [Extract secret keys](https://github.com/s0md3v/Photon/wiki/Usage#extract-secret-keys)
 - [Skip data extraction](https://github.com/s0md3v/Photon/wiki/Usage#skip-data-extraction)
 - [Update](https://github.com/s0md3v/Photon/wiki/Usage#update)
