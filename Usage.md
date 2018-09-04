@@ -19,6 +19,7 @@ usage: photon.py [options]
   --update              update photon
   --dns                 dump dns data
   --only-urls           only extract urls
+  --wayback             Use URLs from archive.org as seeds
   --user-agent          specify user-agent(s)
 ```
 
@@ -112,6 +113,14 @@ With `-e` option you can specify a output format in which the data will be saved
 
 Currently supported formats are:
 - json
+
+### Use URLs from archive.org as seeds
+Option: `--wayback`
+
+This option makes it possible to fetch archived URLs from archive.org and use them as seeds.\
+Only the URLs crawled within current year will be fetched to make sure they aren't dead.
+
+`python photon.py -u "http://example.com" --wayback`
 
 ### Skip data extraction
 Option: `--only-urls`
