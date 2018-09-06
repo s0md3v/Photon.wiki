@@ -14,6 +14,7 @@ usage: photon.py [options]
   -o --output           specify output directory
   --keys                extract secret keys
   --exclude             exclude urls by regex
+  --stdout              print a variable to stdout
   --timeout             http requests timeout
   --ninja               ninja mode
   --update              update photon
@@ -142,6 +143,17 @@ Option: `--keys`
 This switch tells Photon to look for high entropy strings which can be some kind of auth or API keys or hashes.
 
 `python photon.py -u http://example.com --keys`
+
+### Piping (Writing to stdout)
+Option: `--stdout`
+
+You can write a variable of choices to stdout for piping with other programs.\
+Following variables are supported:
+
+`files, intel, robots, custom, failed, internal, scripts, external, fuzzable, endpoints, keys`
+
+`python photon.py -u http://example.com --stdout=custom | resolver.py`
+
 ### Ninja Mode
 Option: `--ninja`
 
