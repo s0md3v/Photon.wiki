@@ -1,7 +1,5 @@
 Welcome to Photon wiki.
 
-> Running photon with python > 3.3 is x2 faster due to ThreadPoolExecutor implementation.
-
 ### Compatibility & Dependencies
 - [Python versions](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#python-versions)
 - [Operating systems](https://github.com/s0md3v/Photon/wiki/Compatibility-&-Dependencies#operating-systems)
@@ -24,6 +22,7 @@ Welcome to Photon wiki.
 - [Use URLs from archive.org as seeds](https://github.com/s0md3v/Photon/wiki/Usage#use-urls-from-archiveorg-as-seeds)
 - [Extract secret keys](https://github.com/s0md3v/Photon/wiki/Usage#extract-secret-keys)
 - [Skip data extraction](https://github.com/s0md3v/Photon/wiki/Usage#skip-data-extraction)
+- [Piping the output](https://github.com/s0md3v/Photon/wiki/Usage#piping-writing-to-stdout)
 - [Update](https://github.com/s0md3v/Photon/wiki/Usage#update)
 - [Ninja mode](https://github.com/s0md3v/Photon/wiki/Usage#ninja-mode)
 - [Enumerate subdomains & DNS data](https://github.com/s0md3v/Photon/wiki/Usage#dumping-dns-data)
