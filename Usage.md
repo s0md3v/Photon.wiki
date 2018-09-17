@@ -159,12 +159,12 @@ Option: `--ninja`
 
 This option enables Ninja mode. In this mode, Photon uses the following websites to make requests on your behalf.
 
+- [developer.facebook.com](https://developer.facebook.com)
 - [codebeautify.org](https://codebeautify.org)
 - [photopea.com](https://www.photopea.com)
 - [pixlr.com](https://pixlr.com/)
 
 Contrary to the name, it doesn't stop you from making requests to the target.\
-For more information see: [Why Photon?](https://github.com/s0md3v/Photon/wiki/Why-Photon%3F)
 
 ### Dumping DNS data
 Option: `--dns`
