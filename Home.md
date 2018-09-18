@@ -13,6 +13,7 @@ Welcome to Photon wiki.
 - [Timeout](https://github.com/s0md3v/Photon/wiki/Usage#timeout)
 - [Delay between each HTTP request](https://github.com/s0md3v/Photon/wiki/Usage#delay-between-each-http-request)
 - [Cookies](https://github.com/s0md3v/Photon/wiki/Usage#cookies)
+- [Verbose output](https://github.com/s0md3v/Photon/wiki/Usage#verbose-output)
 - [Specify output directory](https://github.com/s0md3v/Photon/wiki/Usage#specify-output-directory)
 - [Exclude specific URLs](https://github.com/s0md3v/Photon/wiki/Usage#exclude-specific-urls)
 - [Specify seed URL(s)](https://github.com/s0md3v/Photon/wiki/Usage#specify-seed-urls)
