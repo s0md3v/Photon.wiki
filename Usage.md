@@ -12,6 +12,7 @@ usage: photon.py [options]
   -s --seeds            additional seed urls
   -e --export           export formatted result
   -o --output           specify output directory
+  -v --verbose          verbose output
   --keys                extract secret keys
   --exclude             exclude urls by regex
   --stdout              print a variable to stdout
@@ -74,6 +75,14 @@ Option: `-o` or `--output` **|** Default: `domain name of target`
 Photon saves the results in a directory named after the domain name of the target but you can overwrite this behavior by using this option.
 
 `python photon.py -u "http://example.com" -o "mydir"`
+
+### Verbose output
+Option: `-v` or `--verbose`
+
+In verbose mode, all the pages, keys, files etc. will be printed as they are found.
+
+
+`python photon.py -u "http://example.com" -v`
 
 ### Exclude specific URLs
 Option: `--exclude`
