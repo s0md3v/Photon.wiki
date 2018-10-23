@@ -10,8 +10,7 @@ Feel free to report any bugs you encounter.
 Mac & Windows don't support ANSI escape sequences so the output won't be colored on Mac & Windows.
 
 ### Dependencies
+- tld
 - requests
-- urllib3
-- argparse
 
 Rest of the python libraries used by Photon are standard libraries which come preinstalled with a python interpreter.
