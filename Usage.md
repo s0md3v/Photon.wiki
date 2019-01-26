@@ -14,11 +14,13 @@ usage: photon.py [options]
   -o --output           specify output directory
   -v --verbose          verbose output
   --keys                extract secret keys
+  --clone               clone the website locally
   --exclude             exclude urls by regex
   --stdout              print a variable to stdout
   --timeout             http requests timeout
   --ninja               ninja mode
   --update              update photon
+  --headers             supply http headers
   --dns                 enumerate subdomains & dns data
   --only-urls           only extract urls
   --wayback             Use URLs from archive.org as seeds
@@ -31,6 +33,12 @@ Option: `-u` or `--url`
 Crawl a single website.
 
 `python photon.py -u "http://example.com"`
+
+### Clone the website locally
+Option: `--clone`
+The crawled webpages can be saved locally for later use by using the `--clone` switch as follows
+
+`python photon.py -u "http://example.com" --clone`
 
 ### Depth of crawling
 Option: `-l` or `--level` **|** Default: `2`
