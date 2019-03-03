@@ -131,6 +131,7 @@ With `-e` option you can specify a output format in which the data will be saved
 
 Currently supported formats are:
 - json
+- csv
 
 ### Use URLs from archive.org as seeds
 Option: `--wayback`
